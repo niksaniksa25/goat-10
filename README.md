@@ -1,2 +1,1 @@
-# goat-10
-GOAT 10 — independent football fan catalogue and Messi legacy
+GOAT 10 is an independent fan portfolio project. Product reference prices are original US adidas prices observed on December 8, 2026. Manufacturer product imagery is linked to its original host. Wikimedia Commons career photos are credited on messi.html. No cart, checkout, or transactions.
